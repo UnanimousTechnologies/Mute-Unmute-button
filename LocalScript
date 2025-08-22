@@ -1,0 +1,8 @@
+ local music = game.StarterGui.MainMenu:WaitForChild("Music")
+local muted = false
+
+script.Parent.MouseButton1Click:Connect(function()
+    muted = not muted
+    music.Volume = muted and 0 or 0.5
+    script.Parent.Text = muted and "Unmute" or "Mute"
+end)
